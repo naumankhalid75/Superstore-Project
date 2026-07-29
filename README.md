@@ -1,4 +1,4 @@
-Objective: Analyze global sales and profitability trends
+Analyzed global Sales and Profitability trends
 
 Key Metrics:
 • Total Sales: $4.3M
